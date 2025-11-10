@@ -1,1 +1,7 @@
 # chanbase
+
+
+coinbase
+
+new coin
+
